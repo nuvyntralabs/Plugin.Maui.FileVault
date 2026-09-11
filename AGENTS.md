@@ -7,7 +7,7 @@ Secure local files for .NET MAUI: AES-256-GCM encryption, platform-protected key
 - Package: `Plugin.Maui.FileVault`
 - NuGet: https://www.nuget.org/packages/Plugin.Maui.FileVault
 - GitHub: https://github.com/nuvyntralabs/Plugin.Maui.FileVault
-- Paper: https://niladripadhy.vercel.app/opensource/plugin-maui-file-vault
+- Paper: https://nuvyntralabs.github.io/packages/plugin-maui-file-vault/
 - Catalog: https://github.com/nuvyntralabs/MauiEssentials
 - Versions: net10.0, net10.0-android (API 21+), net10.0-ios (iOS 15+)
 
