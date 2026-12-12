@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.9
+
+- Adds .NET 11. Multi-target libraries keep their existing frameworks and add net11. Single-target libraries are net11.
+
+
 ## 1.0.4
 
 - Rebrand package metadata and catalog references to MauiEssentials.
